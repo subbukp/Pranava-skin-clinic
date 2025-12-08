@@ -56,7 +56,7 @@ export default function Home(){
 const testimonials:Testimonial[] = [
   {
     name: "Sarah M.",
-    text: "Dr. Pranava transformed my skin completely. The acne treatment was amazing!",
+    text: "Dr. Nagalakshmi transformed my skin completely. The acne treatment was amazing!",
     rating: 5
   },
   {
